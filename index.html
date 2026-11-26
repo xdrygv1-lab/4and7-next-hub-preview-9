@@ -590,35 +590,7 @@ document.getElementById('g47f').addEventListener('submit',function(e){e.preventD
 .pvband{position:sticky;top:0;z-index:9999;background:#7c2d12;color:#fff;padding:7px 12px;font:600 13px/1.5 system-ui,sans-serif;text-align:center}
 .pvband a{color:#fff;text-decoration:underline}
 </style>
-<div class="pvband"><span>미리보기 · 지분가치 · 숫자 고치기 · 실제 허브는 그대로</span></div>
-
-<style id="pv-nav-css">
-aside #nav{display:none!important}
-.skinbar ~ .shell .toggle{top:calc(env(safe-area-inset-top,0px) + 78px)}
-.pvnav{display:flex;flex-direction:column;gap:3px}
-.pvnav .pvh{font-size:12px;letter-spacing:.04em;opacity:.7;padding:10px 12px 4px}
-.pvnav .pvfull{margin-top:14px;font-size:12.5px;opacity:.75;padding:0 12px}
-.pvnav .pvfull a{color:inherit}
-</style>
-<script>
-(function(){
-  var h=location.hash.replace('#','');
-  if(!h||h==='home')history.replaceState(null,'','#preview-changes');
-  function mount(){
-    var nav=document.getElementById('nav');if(!nav||document.querySelector('.pvnav'))return;
-    var d=document.createElement('div');d.className='pvnav';
-    d.innerHTML='<div class="pvh">이번 미리보기에서 바뀐 곳</div>'+"<a class=\"navl\" href=\"#preview-changes\">\uc774\ubc88\uc5d0 \ubc14\ub010 \uac83<span class=\"nd\">\uc5ec\uae30\ubd80\ud130 \ubcf4\uc138\uc694</span></a><a class=\"navl\" href=\"#go\">1 \u00b7 \uc5c5\uccb4 \ubd84\uc11d<span class=\"nd\">\ubc14\ub01c \u00b7 \uc5ec\uae30\uc11c \ub3cc\ub824 \ubcf4\uc138\uc694</span></a>"+
-      '<div class="pvfull">다른 메뉴는 실제 허브와 같습니다. <a href="https://xdrygv1-lab.github.io/4and7-next-hub/" target="_blank" rel="noopener">실제 허브 열기</a></div>';
-    nav.parentNode.insertBefore(d,nav);mark();
-  }
-  function mark(){
-    var cur=location.hash||'#preview-changes';
-    document.querySelectorAll('.pvnav .navl').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')===cur)});
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();
-  window.addEventListener('hashchange',function(){var x=location.hash.replace('#','');if(!x||x==='home'){location.replace('#preview-changes');return}mark()});
-})();
-</script>
+<div class="pvband"><span>미리보기 9 · 지분가치 · 숫자 고치기 · 원금형 종신 · 실제 허브는 그대로 · <a href="#preview-changes">이번에 바뀐 것</a> · <a href="#go">1 · 업체 분석에서 돌려 보기</a></span></div>
 </head>
 <body>
 <div class="shell" id="shell">
